@@ -5,9 +5,9 @@
     "minecraftVersion": "1.20.1",
     "modLoader": "FORGE",
     "loaderVersion": "47.4.28",
-    "modpackVersion": "1.0.1",
+    "modpackVersion": "1.0.2",
     "downloadUrl": "https://github.com/ethemkalayci/cookie-core-data/releases/download/NeoDino-1.0.0/Mt.Chao.beta.dine.-0.5.0.zip",
     "sha256": "21cf7a10552517b1ea663777f2c639ea83eb6a724da2285aee5bf924665ab784",
-    "imagePath": ""
+    "imagePath": "https://ethemkalayci.github.io/cookie-core-data/instances/images/62ff7920370a6532205fbd5048814254a48955af579c4b8c8699b8cf987914a1.png"
   }
 ]
