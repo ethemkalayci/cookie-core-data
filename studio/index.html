@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#13121e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cookie Studio">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; manifest-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Cookie Core · Studio</title>
+<link rel="apple-touch-icon" href="../logo.png">
+<link rel="icon" href="../logo.png">
+<link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="studio.js"></script>
+</head>
+<body>
+<header><img src="../logo.png" width="42" height="42" alt=""><b>Cookie Core<small>STUDIO ADMIN</small></b><button id="logout" hidden>Déconnexion</button></header>
+<main>
+<section class="box login" id="login">
+  <p class="label">Espace privé</p>
+  <h1>Ton studio</h1>
+  <p>Gère les annonces et les modpacks depuis ton iPhone. Les mises à jour du launcher restent sur le PC.</p>
+  <form id="auth" autocomplete="off">
+    <label for="key">Jeton GitHub à permissions limitées</label>
+    <input id="key" type="password" placeholder="github_pat_…" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+    <button class="primary">Se connecter</button>
+  </form>
+  <details>
+    <summary>Configurer mon accès GitHub</summary>
+    <ol>
+      <li><a href="https://github.com/settings/personal-access-tokens/new?name=Cookie+Core+Studio&amp;target_name=ethemkalayci&amp;contents=write&amp;expires_in=30" target="_blank" rel="noopener noreferrer">Créer un jeton à durée limitée ↗</a></li>
+      <li>Choisis « Only select repositories » puis uniquement <b>cookie-core-data</b>.</li>
+      <li>Dans « Permissions », règle « Contents » sur « Read and write ». Garde les autres permissions par défaut.</li>
+      <li>Génère le jeton et colle-le ici. Ne le partage jamais.</li>
+    </ol>
+  </details>
+  <p class="hint">Le studio garde le jeton uniquement en mémoire et l’envoie à l’API GitHub. La session se ferme après 30 minutes d’inactivité.</p>
+</section>
+<p id="status" role="status" aria-live="polite"></p>
+<section id="dashboard" hidden>
+  <div class="hero">
+    <p class="label">Catalogue · Cookie Core</p>
+    <h1>Publications</h1>
+    <div class="actions"><button id="add" class="primary">Nouvelle annonce</button><button id="refresh">Actualiser</button></div>
+  </div>
+  <nav aria-label="Contenu"><button data-tab="news">Annonces</button><button data-tab="instances">Modpacks</button><button data-tab="draft">Brouillons</button></nav>
+  <input id="search" type="search" placeholder="Rechercher…" aria-label="Rechercher">
+  <div id="list"></div>
+  <p class="hint">Les publications sont communes au PC et à l’iPhone. Les brouillons restent dans ce navigateur.</p>
+</section>
+</main>
+<dialog id="editor" aria-labelledby="heading">
+  <form id="edit">
+    <div class="row"><h2 id="heading"></h2><button id="close" type="button" aria-label="Fermer">✕</button></div>
+    <fieldset id="news">
+      <label>Titre<input name="titre" required></label>
+      <label>Catégorie<input name="categorie" required></label>
+      <label>Date affichée<input name="publicationDate" required type="date"></label>
+      <label>Description<textarea name="description" rows="6" required></textarea></label>
+      <label>Lien HTTPS facultatif<input name="url" type="url" placeholder="Article automatique si vide"></label>
+    </fieldset>
+    <fieldset id="instances">
+      <label>Nom du modpack<input name="name" required></label>
+      <label>Version du modpack<input name="modpackVersion" required></label>
+      <label>Version Minecraft<input name="minecraftVersion" required></label>
+      <label>Loader<select name="modLoader"><option>VANILLA</option><option>FORGE</option><option>NEOFORGE</option><option>FABRIC</option></select></label>
+      <label>Version du loader<input name="loaderVersion"></label>
+      <label>Archives GitHub du studio<select id="archives"><option value="">Lien manuel ou actuel</option></select></label>
+      <p class="hint">Pour un nouveau ZIP, utilise le PC ou <a href="https://github.com/ethemkalayci/cookie-core-data/releases/new" target="_blank" rel="noopener noreferrer">héberge le ZIP sur GitHub ↗</a> puis recharge les archives.</p>
+      <button type="button" id="reload">Recharger les archives</button>
+      <label>URL HTTPS du ZIP<input type="url" name="downloadUrl"></label>
+      <label>SHA-256 du ZIP<input name="sha256" autocapitalize="off" spellcheck="false"></label>
+    </fieldset>
+    <label>Illustration facultative<input type="file" id="image" accept="image/png,image/jpeg"></label>
+    <img id="preview" alt="Aperçu de l’illustration" hidden>
+    <button type="button" id="remove" hidden>Retirer l’image</button>
+    <p id="error" role="alert"></p>
+    <div class="actions sticky"><button class="primary" type="submit">Enregistrer le brouillon</button></div>
+  </form>
+</dialog>
+</body></html>

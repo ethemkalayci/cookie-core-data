@@ -1,0 +1,46 @@
+:root{color-scheme:dark;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#f8f6ff;background:#100f1b;--line:#ffffff24;--accent:#d3bcff;--muted:#cbc5db}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:auto;max-width:900px;padding:max(16px,env(safe-area-inset-top)) 16px max(36px,env(safe-area-inset-bottom))}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(180deg,#13102061,#100f1b 88%),url(../world.webp) 50% 50%/cover;z-index:-1}
+header,.row,.actions,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.box,dialog,.hero,nav,#status:not(:empty){border-radius:20px;border:1px solid var(--line);background:#201e30ee;box-shadow:0 12px 40px #09071433}
+header{padding:14px;backdrop-filter:blur(16px)}
+header b{font-size:18px;line-height:1.2}
+small,.label{display:block;color:var(--accent);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-top:3px}
+#logout,.row button:last-child{margin-left:auto}
+.box,dialog,.hero{padding:clamp(18px,4vw,36px);margin:18px 0}
+.login{max-width:490px;margin:clamp(30px,8vh,80px) auto 0}
+h1,h2,p{margin:0;overflow-wrap:anywhere}
+h1{font-size:clamp(34px,6vw,48px);letter-spacing:-.05em;margin:4px 0 12px}
+h2{font-size:20px;letter-spacing:-.4px}
+p{color:var(--muted)}
+.hint,.meta{font-size:14px;margin-top:12px}
+button,input,textarea,select{font:inherit;color:inherit;border:1px solid var(--line);border-radius:12px;min-height:44px;background:#13121e;padding:10px;width:100%;max-width:100%}
+button{background:#ffffff0b;cursor:pointer;font-size:14px;font-weight:600;width:auto;padding-inline:14px}
+button:active{background:#ffffff24}
+button:disabled{opacity:.52}
+.primary,nav [aria-current]{background:var(--accent);color:#211432}
+a,summary{color:var(--accent);cursor:pointer}
+li{margin:10px 0}
+label{display:block;font-size:14px;font-weight:600;margin:16px 0}
+label input,label select,label textarea,#key{display:block;margin-top:6px;font-size:16px;font-weight:400}
+#auth{margin:24px 0}
+#auth label{margin-bottom:0}
+#auth button{margin-top:14px;width:100%}
+#status:not(:empty){padding:14px;margin-top:14px;color:#e3daff}
+#status.bad,#error{color:#ffb5bc}
+nav{padding:5px;margin-bottom:16px;gap:2px;flex-wrap:nowrap}
+nav button{flex:1;padding:8px 2px;background:none;border:none;font-size:clamp(12px,3.55vw,15px)}
+.hero{background:linear-gradient(90deg,#181329ee,#23193460),url(../world.webp) center/cover}
+article .actions,.sticky{margin-top:18px}
+.excerpt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:10px}
+.danger{color:#ffb6bc}
+fieldset{padding:0;border:none;margin:0}
+dialog{margin:auto;width:min(600px,96vw);max-height:92dvh;background:#201e30;color:inherit;overscroll-behavior:contain}
+dialog::backdrop{background:#060611c9;backdrop-filter:blur(8px)}
+.sticky{position:sticky;bottom:-18px;background:#201e30;padding:10px 0}
+.sticky button{width:100%}
+#preview{max-width:100%;max-height:180px;border-radius:12px;display:block;margin-bottom:8px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:375px){header{gap:5px;padding:8px}header b{font-size:15px}#logout{padding:6px}}
