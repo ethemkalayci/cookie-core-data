@@ -12,7 +12,7 @@
     "id": 5,
     "titre": "Cookie Core 1.0.199 • Changer de disque",
     "description": "Déplacement complet\nDéplace Cookie Core, Prism, tes instances et tes réglages vers un autre disque depuis Paramètres → Minecraft et stockage. Une sauvegarde reste sur le disque d’origine.\n\nNettoyage\nAprès le transfert, Cookie Core désinstalle les anciennes versions détectées dans le dossier d’origine.\n\nCorrection Java\nLes applications Java sans lien avec Minecraft ne bloquent plus le transfert. Ferme simplement Minecraft et Prism avant de commencer.",
-    "imageUrl": "https://ethemkalayci.github.io/cookie-core-data/news/images/23b77aa931bb827361a36e45a4f4dd98a41e305803216b530b756edf3f5161d3.jpg",
+    "imageUrl": "https://ethemkalayci.github.io/cookie-core-data/news/images/385bc300846f425b53a886c79ab7e1ad4efb464d7990156164c7a669bd630b4d.jpg",
     "categorie": "Mise à jour",
     "publicationDate": "2026-12-23",
     "url": "https://ethemkalayci.github.io/cookie-core-data/news/article.html?id=5"
