@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": 4,
+    "name": "NeoDino",
+    "minecraftVersion": "1.20.1",
+    "modLoader": "FORGE",
+    "loaderVersion": "47.4.28",
+    "modpackVersion": "1.0.0",
+    "downloadUrl": "",
+    "sha256": "",
+    "imagePath": ""
+  }
+]
