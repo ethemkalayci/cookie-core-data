@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": 4,
+    "titre": "Cookie Core est enfin disponible !",
+    "description": "Après plusieurs mois de développement, nous sommes heureux de vous annoncer la sortie officielle de Cookie Core !\n\nRetrouvez toutes les aventures de Cookies Studio au même endroit, installez vos modpacks en quelques clics et personnalisez votre expérience Minecraft.\n\nCette première version marque le début d'une longue aventure. De nouvelles fonctionnalités, améliorations et surprises vous attendent prochainement.\n\nMerci à tous pour votre soutien et bienvenue sur Cookie Core !\n\n— L'équipe Cookies Studio 🍪",
+    "imageUrl": "",
+    "categorie": "Annonce",
+    "publicationDate": "2026-12-23",
+    "url": "https://ethemkalayci.github.io/cookie-core-data/news/article.html?id=4"
+  }
+]
