@@ -9,16 +9,5 @@
     "modpackVersion": "1.0.1",
     "downloadUrl": "https://github.com/ethemkalayci/cookie-core-data/releases/download/Montdino-v1.0.1/MontDino-Prism-1.0.1-nettoye.zip",
     "sha256": "9a95e48126e5f47cf1b4e8d6cfcb73ddbd71b96ee3c8582db2291dec9e962777"
-  },
-  {
-    "id": 2,
-    "name": "Cookix",
-    "minecraftVersion": "26.2",
-    "modLoader": "VANILLA",
-    "loaderVersion": null,
-    "imagePath": "https://ethemkalayci.github.io/cookie-core-data/instances/images/instances2.jpg",
-    "modpackVersion": "1.0.0",
-    "downloadUrl": "",
-    "sha256": ""
   }
 ]
