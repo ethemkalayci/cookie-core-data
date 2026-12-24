@@ -17,5 +17,15 @@
     "publicationDate": "2026-12-23",
     "url": "https://ethemkalayci.github.io/cookie-core-data/news/article.html?id=5",
     "visible": true
+  },
+  {
+    "id": 6,
+    "visible": true,
+    "titre": "Cookie Core 1.0.200 • Tes instances au même endroit",
+    "description": "Mes instances\nRetrouve tes profils personnels et tes parties Vanilla au même endroit. Crée un profil Vanilla, Forge, NeoForge, Fabric ou Quilt, ajoute ton image et règle la mémoire. Tu peux aussi dupliquer un profil, importer une instance Prism ou MultiMC et l’exporter en ZIP.\n\nModpacks Cookies Studio\nChoisis ton modpack et clique sur Jouer. Cookie Core vérifie les mises à jour avant le lancement.\n\nPacks de ressources et shaders\nGlisse tes fichiers dans le launcher, active tes packs, change leur ordre et sélectionne ton shader si Iris, Oculus ou OptiFine est installé.\n\nSauvegarde\nSi tu désinstalles une instance, tu peux conserver une sauvegarde complète.",
+    "imageUrl": "https://ethemkalayci.github.io/cookie-core-data/news/images/385bc300846f425b53a886c79ab7e1ad4efb464d7990156164c7a669bd630b4d.jpg",
+    "categorie": "Mise à jour",
+    "publicationDate": "2026-12-24",
+    "url": "https://ethemkalayci.github.io/cookie-core-data/news/article.html?id=6"
   }
 ]
