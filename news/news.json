@@ -27,5 +27,15 @@
     "categorie": "Mise à jour",
     "publicationDate": "2026-12-24",
     "url": "https://ethemkalayci.github.io/cookie-core-data/news/article.html?id=6"
+  },
+  {
+    "id": 7,
+    "visible": true,
+    "titre": "Cookie Core 1.0.201 • Ton activité sur Discord",
+    "description": "Discord\nTon profil Discord affiche maintenant ton activité dans Cookie Core : ton instance, la version de Minecraft et ton temps de jeu. Ouvre simplement Discord et le launcher, sans connexion ni réglage.\n\nPendant toute la partie\nTu peux fermer Cookie Core en jouant. Ton activité reste affichée jusqu’à la fermeture de Minecraft.\n\nÀ toi de choisir\nDans Paramètres → Intégration Discord, choisis les informations à partager ou désactive la fonction.",
+    "imageUrl": "https://ethemkalayci.github.io/cookie-core-data/news/images/385bc300846f425b53a886c79ab7e1ad4efb464d7990156164c7a669bd630b4d.jpg",
+    "categorie": "Mise à jour",
+    "publicationDate": "2026-12-24",
+    "url": "https://ethemkalayci.github.io/cookie-core-data/news/article.html?id=7"
   }
 ]
