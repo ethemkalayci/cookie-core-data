@@ -22,6 +22,7 @@
     "modpackVersion": "1.0.0",
     "downloadUrl": "https://github.com/ethemkalayci/cookie-core-data/releases/download/StudiousGoose-1.0.0/StudiousGoose.s.SMP.Additions.zip",
     "sha256": "6238cc3d8df4bf0845a1699697736de059ff3c8a1e2f7ea68faeb31ae55e87b7",
-    "imagePath": "https://ethemkalayci.github.io/cookie-core-data/instances/images/12cd2b388406e62e0ee3a344c0823034dd85d3faadfd52ce6d75a76b2a3d7d1e.jpg"
+    "imagePath": "https://ethemkalayci.github.io/cookie-core-data/instances/images/12cd2b388406e62e0ee3a344c0823034dd85d3faadfd52ce6d75a76b2a3d7d1e.jpg",
+    "discordAssetKey": "goose world"
   }
 ]
