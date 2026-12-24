@@ -37,5 +37,15 @@
     "categorie": "Mise à jour",
     "publicationDate": "2026-12-24",
     "url": "https://ethemkalayci.github.io/cookie-core-data/news/article.html?id=7"
+  },
+  {
+    "id": 8,
+    "visible": true,
+    "titre": "Cookie Core 1.0.203 • Ta nouvelle interface",
+    "description": "Interface Cookies Studio\nInventaires, boutons, cœurs, faim et barre d’action : tes modpacks officiels ont maintenant leur propre interface, entre racines, améthyste et cookies.\n\nRien à installer\nMets à jour Cookie Core et clique sur Jouer. L’interface est remise en place à chaque lancement, en Minecraft 26.2 et 1.20.1.\n\nTes packs et tes réglages\nTes propres packs de ressources et tes réglages sont conservés. Tes instances personnelles ne changent pas.",
+    "imageUrl": "https://ethemkalayci.github.io/cookie-core-data/news/images/385bc300846f425b53a886c79ab7e1ad4efb464d7990156164c7a669bd630b4d.jpg",
+    "categorie": "Mise à jour",
+    "publicationDate": "2026-12-24",
+    "url": "https://ethemkalayci.github.io/cookie-core-data/news/article.html?id=8"
   }
 ]
